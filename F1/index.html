@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Griya Mulia Cisauk - Perumahan Mewah Modern</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/logo.webp" alt="Griya Mulia Cisauk" class="logo-img">
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#features">Fasilitas</a></li>
+                <li><a href="#gallery">Galeri</a></li>
+                <li><a href="#video">Video</a></li>
+                <li><a href="#location">Lokasi</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <a href="https://wa.me/6281234567890" target="_blank" class="whatsapp-float" id="whatsappFloat">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <section id="home" class="hero-section parallax-section">
+        <div class="parallax-bg" data-speed="0.5"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content slide-in-left">
+            <h1 class="hero-title">Griya Mulia Cisauk</h1>
+            <p class="hero-subtitle">Hunian Mewah Modern di Lokasi Strategis</p>
+            <p class="hero-description">Nikmati kehidupan berkualitas dengan desain modern, fasilitas lengkap, dan lingkungan yang asri</p>
+            <a href="#about" class="cta-button">Jelajahi Sekarang</a>
+        </div>
+    </section>
+
+    <section class="slider-section parallax-section">
+        <div class="parallax-bg" data-speed="0.3"></div>
+        <div class="container">
+            <div class="slider-container zoom-in">
+                <div class="slider-wrapper" id="sliderWrapper">
+                    <div class="slide active">
+                        <img src="images/slide1.jpg" alt="Griya Mulia 1">
+                        <div class="slide-caption">Tampak Depan Perumahan</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/slide2.jpg" alt="Griya Mulia 2">
+                        <div class="slide-caption">Interior Modern</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/slide3.jpg" alt="Griya Mulia 3">
+                        <div class="slide-caption">Taman & Fasilitas</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/slide4.jpg" alt="Griya Mulia 4">
+                        <div class="slide-caption">Area Parkir</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                <div class="slider-dots" id="sliderDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section parallax-section">
+        <div class="parallax-bg" data-speed="0.4"></div>
+        <div class="container">
+            <div class="section-header slide-in-left">
+                <h2 class="section-title">Tentang Griya Mulia Cisauk</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text slide-in-left">
+                    <h3>Hunian Impian Keluarga Indonesia</h3>
+                    <p>Griya Mulia Cisauk adalah perumahan modern yang dirancang khusus untuk memenuhi kebutuhan hunian keluarga Indonesia. Berlokasi strategis di Cisauk, Tangerang, kami menawarkan hunian berkualitas dengan desain arsitektur modern dan fasilitas lengkap.</p>
+                    <p>Dengan luas area yang luas dan konsep hijau yang asri, Griya Mulia Cisauk memberikan kenyamanan maksimal untuk Anda dan keluarga. Setiap unit dirancang dengan cermat untuk memaksimalkan pencahayaan alami dan sirkulasi udara.</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Unit Tersedia</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">5 Ha</div>
+                            <div class="stat-label">Luas Area</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24/7</div>
+                            <div class="stat-label">Keamanan</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image slide-in-right">
+                    <div class="image-3d-container">
+                        <img src="images/about.jpg" alt="Tentang Griya Mulia" class="image-3d">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section parallax-section">
+        <div class="parallax-bg" data-speed="0.3"></div>
+        <div class="container">
+            <div class="section-header zoom-in">
+                <h2 class="section-title">Fasilitas Unggulan</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Nikmati berbagai fasilitas premium untuk kenyamanan hidup Anda</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card slide-in-left">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Keamanan 24 Jam</h3>
+                    <p>Sistem keamanan terintegrasi dengan CCTV dan petugas security profesional</p>
+                </div>
+                <div class="feature-card zoom-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-swimming-pool"></i>
+                    </div>
+                    <h3>Kolam Renang</h3>
+                    <p>Kolam renang modern dengan area khusus anak dan dewasa</p>
+                </div>
+                <div class="feature-card slide-in-right">
+                    <div class="feature-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Fitness Center</h3>
+                    <p>Pusat kebugaran lengkap dengan peralatan modern</p>
+                </div>
+                <div class="feature-card slide-in-left">
+                    <div class="feature-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Taman Hijau</h3>
+                    <p>Taman luas dengan landscape asri untuk bersantai keluarga</p>
+                </div>
+                <div class="feature-card zoom-in">
+                    <div class="feature-icon">
+                        <i class="fas fa-child"></i>
+                    </div>
+                    <h3>Playground</h3>
+                    <p>Area bermain anak yang aman dan menyenangkan</p>
+                </div>
+                <div class="feature-card slide-in-right">
+                    <div class="feature-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3>Parkir Luas</h3>
+                    <p>Area parkir yang luas dan aman untuk kendaraan Anda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specs-section parallax-section">
+        <div class="parallax-bg" data-speed="0.4"></div>
+        <div class="container">
+            <div class="section-header slide-in-right">
+                <h2 class="section-title">Spesifikasi Rumah</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="specs-grid">
+                <div class="spec-card slide-in-left">
+                    <h3>Tipe 36/72</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Luas Bangunan: 36 m²</li>
+                        <li><i class="fas fa-check"></i> Luas Tanah: 72 m²</li>
+                        <li><i class="fas fa-check"></i> 2 Kamar Tidur</li>
+                        <li><i class="fas fa-check"></i> 1 Kamar Mandi</li>
+                        <li><i class="fas fa-check"></i> Carport</li>
+                        <li><i class="fas fa-check"></i> Taman Depan</li>
+                    </ul>
+                    <div class="spec-price">Rp 450 Juta</div>
+                </div>
+                <div class="spec-card zoom-in featured">
+                    <div class="featured-badge">Paling Diminati</div>
+                    <h3>Tipe 45/90</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Luas Bangunan: 45 m²</li>
+                        <li><i class="fas fa-check"></i> Luas Tanah: 90 m²</li>
+                        <li><i class="fas fa-check"></i> 2 Kamar Tidur</li>
+                        <li><i class="fas fa-check"></i> 2 Kamar Mandi</li>
+                        <li><i class="fas fa-check"></i> Carport</li>
+                        <li><i class="fas fa-check"></i> Taman Depan & Belakang</li>
+                    </ul>
+                    <div class="spec-price">Rp 650 Juta</div>
+                </div>
+                <div class="spec-card slide-in-right">
+                    <h3>Tipe 60/120</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Luas Bangunan: 60 m²</li>
+                        <li><i class="fas fa-check"></i> Luas Tanah: 120 m²</li>
+                        <li><i class="fas fa-check"></i> 3 Kamar Tidur</li>
+                        <li><i class="fas fa-check"></i> 2 Kamar Mandi</li>
+                        <li><i class="fas fa-check"></i> Garasi & Carport</li>
+                        <li><i class="fas fa-check"></i> Taman Luas</li>
+                    </ul>
+                    <div class="spec-price">Rp 850 Juta</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery-section parallax-section">
+        <div class="parallax-bg" data-speed="0.3"></div>
+        <div class="container">
+            <div class="section-header zoom-in">
+                <h2 class="section-title">Galeri Kami</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Lihat keindahan Griya Mulia Cisauk</p>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+                <div class="gallery-item slide-in-left" data-image="images/gallery1.jpg">
+                    <img src="images/gallery1.jpg" alt="Gallery 1">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-in" data-image="images/gallery2.jpg">
+                    <img src="images/gallery2.jpg" alt="Gallery 2">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item slide-in-right" data-image="images/gallery3.jpg">
+                    <img src="images/gallery3.jpg" alt="Gallery 3">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item slide-in-left" data-image="images/gallery4.jpg">
+                    <img src="images/gallery4.jpg" alt="Gallery 4">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item zoom-in" data-image="images/gallery5.jpg">
+                    <img src="images/gallery5.jpg" alt="Gallery 5">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item slide-in-right" data-image="images/gallery6.jpg">
+                    <img src="images/gallery6.jpg" alt="Gallery 6">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gallery-modal" id="galleryModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content-3d">
+            <img src="" alt="Gallery Image" id="modalImage">
+        </div>
+        <button class="modal-nav prev" id="modalPrev"><i class="fas fa-chevron-left"></i></button>
+        <button class="modal-nav next" id="modalNext"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <section id="video" class="video-section parallax-section">
+        <div class="parallax-bg" data-speed="0.4"></div>
+        <div class="container">
+            <div class="section-header slide-in-left">
+                <h2 class="section-title">Video Tour</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Jelajahi Griya Mulia Cisauk secara virtual</p>
+            </div>
+            <div class="video-container zoom-in">
+                <video id="videoPlayer" poster="images/video-poster.jpg">
+                    <source src="images/griya-mulia-tour.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung video tag.
+                </video>
+                <div class="video-controls" id="videoControls">
+                    <button class="video-play-btn" id="videoPlayBtn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <div class="video-progress" id="videoProgress">
+                        <div class="video-progress-bar" id="videoProgressBar"></div>
+                    </div>
+                    <span class="video-time" id="videoTime">0:00 / 0:00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location-section parallax-section">
+        <div class="parallax-bg" data-speed="0.3"></div>
+        <div class="container">
+            <div class="section-header slide-in-right">
+                <h2 class="section-title">Lokasi Strategis</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Jl. Padat Karya, Cisauk, Kec. Cisauk, Kabupaten Tangerang, Banten 15341</p>
+            </div>
+            <div class="location-content">
+                <div class="location-info slide-in-left">
+                    <h3>Akses Mudah ke:</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 5 menit ke Stasiun Cisauk</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 10 menit ke Gading Serpong</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 15 menit ke BSD City</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 20 menit ke Bandara Soekarno-Hatta</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Dekat dengan sekolah, rumah sakit, dan pusat perbelanjaan</li>
+                    </ul>
+                </div>
+                <div class="location-map zoom-in">
+                    <div id="map" class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.5396847938894!2d106.63658931477326!3d-6.319449195434868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e55555555555%3A0x555555555555555!2sJl.%20Padat%20Karya%2C%20Cisauk%2C%20Kec.%20Cisauk%2C%20Kabupaten%20Tangerang%2C%20Banten%2015341!5e0!3m2!1sid!2sid!4v1234567890"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                        <a href="https://www.google.com/maps/dir//Jl.+Padat+Karya,+Cisauk,+Kec.+Cisauk,+Kabupaten+Tangerang,+Banten+15341" target="_blank" class="map-link">
+                            <i class="fas fa-directions"></i> Dapatkan Arah
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section parallax-section">
+        <div class="parallax-bg" data-speed="0.4"></div>
+        <div class="container">
+            <div class="section-header zoom-in">
+                <h2 class="section-title">Hubungi Kami</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Kami siap membantu mewujudkan hunian impian Anda</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card slide-in-left">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3>Telepon</h3>
+                    <p>+62 812-3456-7890</p>
+                    <p>+62 821-9876-5432</p>
+                </div>
+                <div class="contact-card zoom-in">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>info@griyamulia.com</p>
+                    <p>marketing@griyamulia.com</p>
+                </div>
+                <div class="contact-card slide-in-right">
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 08:00 - 17:00</p>
+                    <p>Sabtu - Minggu: 09:00 - 15:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="images/logo.webp" alt="Griya Mulia" class="footer-logo">
+                    <p>Hunian mewah modern dengan fasilitas lengkap dan lokasi strategis di Cisauk, Tangerang.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Link Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#features">Fasilitas</a></li>
+                        <li><a href="#gallery">Galeri</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontak</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Jl. Padat Karya, Cisauk, Tangerang</li>
+                        <li><i class="fas fa-phone"></i> +62 812-3456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@griyamulia.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Griya Mulia Cisauk. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
